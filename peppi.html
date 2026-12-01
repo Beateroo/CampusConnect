@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Peppi-näkymä: HOPS-rakenne, kurssi-ilmoittautumiset sekä opetus- ja tenttiaikataulut.">
+    <title>Peppi-näkymä – Solmu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand-meta">
+                <img class="brand-logo" src="kuvat/Solmu_logo.jpg" alt="Solmu-palvelun kuvake" width="36" height="36">
+                <div>
+                    <p class="brand-title">Solmu · Peppi</p>
+                    <p class="brand-subtitle">Heikki Iso-Sipilä</p>
+                </div>
+            </div>
+            <a class="chip-link" href="index.html">HOPS</a>
+        </header>
+
+        <main>
+            <div class="banner-success" role="status">
+                <span>✓ Ilmoittautuminen päivitetty.</span>
+                <a href="index.html" class="section-link">Kojelaudalle</a>
+            </div>
+
+            <div class="page-header">
+                <h1>Peppi-näkymä</h1>
+                <p class="page-lead">Opintojen suunnittelu, HOPS, kurssivalinnat ja ilmoittautumiset</p>
+            </div>
+
+            <section class="section-block" aria-labelledby="hops-rakenne-otsikko">
+                <div class="section-header">
+                    <h2 id="hops-rakenne-otsikko">HOPS-rakenne</h2>
+                </div>
+                <ul class="card-list">
+                    <li class="list-row">
+                        <div>
+                            <h3>Perusopinnot</h3>
+                            <p class="meta-text">Kaikki pakolliset suoritettu</p>
+                        </div>
+                        <span class="badge badge-ok">60 / 60 op</span>
+                    </li>
+                    <li class="list-row">
+                        <div>
+                            <h3>Aineopinnot</h3>
+                            <p class="meta-text">3 kurssia käynnissä</p>
+                        </div>
+                        <span class="badge badge-peppi">55 / 120 op</span>
+                    </li>
+                    <li class="list-row">
+                        <div>
+                            <h3>Vapaasti valittavat</h3>
+                            <p class="meta-text">Kieli- ja työelämäopinnot</p>
+                        </div>
+                        <span class="badge badge-warn">20 / 60 op</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="section-block" aria-labelledby="ilmoittautumiset-otsikko">
+                <div class="section-header">
+                    <h2 id="ilmoittautumiset-otsikko">Kurssi-ilmoittautumiset</h2>
+                </div>
+                <ul class="card-list">
+                    <li class="card">
+                        <div class="section-header">
+                            <div>
+                                <h3>Ohjelmistotuotanto I</h3>
+                                <p class="meta-text">5 op · Ilmoittautuminen 5.12. asti</p>
+                            </div>
+                            <span class="badge badge-peppi">Avoinna</span>
+                        </div>
+                        <p>Kevätperiodin 3 pakollinen aineopinto. Luennot alkavat 12.1.2027.</p>
+                        <div class="hops-footer">
+                            <span class="meta-text">Paikkoja: 18 / 60</span>
+                            <a class="btn btn-primary" href="moodle.html">Ilmoittaudu</a>
+                        </div>
+                    </li>
+
+                    <li class="card">
+                        <div class="section-header">
+                            <div>
+                                <h3>Tieteellinen kirjoittaminen</h3>
+                                <p class="meta-text">3 op · Ilmoittautuminen 10.12. asti</p>
+                            </div>
+                            <span class="badge badge-ok">Ilmoittautunut</span>
+                        </div>
+                        <p>Valittu ryhmä 2 (torstaisin klo 14.15).</p>
+                        <div class="hops-footer">
+                            <span class="meta-text">Paikkasi vahvistettu</span>
+                            <a class="btn btn-secondary" href="kalenteri.html">Peruuta</a>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="section-block" aria-labelledby="aikataulut-peppi-otsikko">
+                <div class="section-header">
+                    <h2 id="aikataulut-peppi-otsikko">Opetus- ja tenttiaikataulut</h2>
+                </div>
+                <ul class="card-list">
+                    <li class="list-row">
+                        <a class="row-link" href="kalenteri.html">
+                            <div>
+                                <h3>Luennot ja lähiopetus Kalenterissa</h3>
+                                <p class="meta-text">Avaa viikkolukujärjestys Peppi-suodatuksella</p>
+                            </div>
+                            <span class="chevron" aria-hidden="true">›</span>
+                        </a>
+                    </li>
+                    <li class="list-row">
+                        <a class="row-link" href="kalenteri.html">
+                            <div>
+                                <h3>Tentti-ilmoittautumiset ja EXAM</h3>
+                                <p class="meta-text">2 tulevaa tenttiä joulukuussa</p>
+                            </div>
+                            <span class="chevron" aria-hidden="true">›</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Solmu · Peppi-näkymä – HOPS ja kurssi-ilmoittautumiset koottuna.</p>
+        </footer>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Päävalikko">
+        <a href="index.html"><span class="nav-icon" aria-hidden="true">⊞</span><span>Kojelauta</span></a>
+        <a href="peppi.html" aria-current="page"><span class="nav-icon"
+                aria-hidden="true">🎓</span><span>Peppi</span></a>
+        <a href="moodle.html"><span class="nav-icon" aria-hidden="true">📘</span><span>Moodle</span></a>
+        <a href="kalenteri.html"><span class="nav-icon" aria-hidden="true">🗓</span><span>Kalenteri</span></a>
+    </nav>
+</body>
+
+</html>
