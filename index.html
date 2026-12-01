@@ -2,30 +2,24 @@
 <html lang="fi">
 
 <head>
-
   <title>CampusConnect</title>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="author" content="Elina">
-
-  <link rel="manifest" href="manifest.json">
-
+  <meta name="description"
+    content="CampusConnect kokoaa kampuksen uutiset, tapahtumat ja opiskelijapalvelut yhteen näkymään.">
   <meta name="theme-color" content="#0079C2">
 
+  <link rel="manifest" href="manifest.json">
   <link href="style.css" rel="stylesheet" type="text/css">
-
-
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
-
-
-
 </head>
 
 <body>
 
   <header>
-    <h1><span class="material-symbols-outlined">school</span> CampusConnect</h1>
+    <h1><span class="material-symbols-outlined" aria-hidden="true">school</span> CampusConnect</h1>
     <!-- ylätunnisteessa taustakuva ja tervetuloteksti -->
     <div class="welcome">
       <p class="hello">Hei, Heikki Iso-Sipilä!</p>
@@ -36,7 +30,6 @@
   <main>
 
     <!-- Pikapalvelut -->
-    <!-- Liitä näihin kuvakkeet ja linkit. -->
     <div id="quick-services">
       <a href="Solmu/index.html" class="service-btn"><img src="Solmu/kuvat/Solmu_logo.png" alt="Solmu"></a>
       <a href="#" class="service-btn"><img src="palvelut/kuvat_palvelut/palvelu_B.png" alt="Palvelu B"></a>
@@ -50,28 +43,39 @@
         <h2>Tärkeimmät tänään</h2>
         <ul>
           <!-- start-luokalla nostetaan uutiset etusivulle mobiilissa -->
-          <li class="start"><a href="Uutinen/uutinen.html"><span>Uusi Solmu-palvelu on
-                avattu! </span><br> Solmu kokoaa Pepin, Moodlen ja kalenteritoiminnot yhdelle näytölle </a></li>
-          <li class="start"><a><span>Suosittu artisti esiintyi avajaisissa</span><br>
-              Pasilan kampuksen avajaisissa esiintyi yksi tämän hetken valovoimaisimmista artisteista. Tilaisuus
-              striimattiin muille kampuksille. </a></li>
-          <li><a href=""><span>Uusi opiskelija ruokala on avattu</span> <br>
-              Pasilan kampuksen läheisyyteen on avattu uusi opiskelijaruokala. </a>
+          <li class="start">
+            <a href="Uutinen/uutinen.html">
+              <span>Uusi Solmu-palvelu on avattu!</span><br>
+              Solmu kokoaa Pepin, Moodlen ja kalenteritoiminnot yhdelle näytölle
+            </a>
           </li>
-          <li><span>Johdanto digitaalisiin palveluihin -opintojakso on saanut uudentoimeksiannon</span><br>Johdanto
-            digitaalisiin palveluihin -opintojakso on saanut uuden toimeksiannon, jossa suunnitellaan ja toteutetaan
-            opiskelijoille suunnattua uutta palvelua helpottamaan heidän arkeaan.</li>
-          <li><span>Ilmainen joogaviikko 11.- 15.11. </span><br>Marraskuussa toteutetaan yleisön pyynnöstä suuren
-            suosion saanut joogaviikko jo viidennen kerran.</li>
+          <li class="start">
+            <span>Suosittu artisti esiintyi avajaisissa</span><br>
+            Pasilan kampuksen avajaisissa esiintyi yksi tämän hetken valovoimaisimmista artisteista. Tilaisuus
+            striimattiin muille kampuksille.
+          </li>
+          <li>
+            <span>Uusi opiskelijaruokala on avattu</span><br>
+            Pasilan kampuksen läheisyyteen on avattu uusi opiskelijaruokala.
+          </li>
+          <li>
+            <span>Johdanto digitaalisiin palveluihin -opintojakso on saanut uuden toimeksiannon</span><br>
+            Johdanto digitaalisiin palveluihin -opintojakso on saanut uuden toimeksiannon, jossa suunnitellaan ja
+            toteutetaan opiskelijoille suunnattua uutta palvelua helpottamaan heidän arkeaan.
+          </li>
+          <li>
+            <span>Ilmainen joogaviikko 11.–15.11.</span><br>
+            Marraskuussa toteutetaan yleisön pyynnöstä suuren suosion saanut joogaviikko jo viidennen kerran.
+          </li>
         </ul>
       </div>
 
       <div id="events">
         <h2>Tulevat tapahtumat</h2>
 
-        <!-- tapahtumakortit: kuva, otsikko, luettelossa tiedot, linkki ilmoittautumislomakkeeseen -->
+        <!-- tapahtumakortit: kuva, otsikko, luettelossa tiedot, ilmoittautumispainike -->
         <div class="events-item">
-          <img src="kuvat/juhlat_AI.png" alt="AI:illa tuotettu kuva juhlista">
+          <img src="kuvat/juhlat_AI.png" alt="Tekoälyllä luotu kuva opiskelijabileistä">
           <div>
             <h3>Opiskelijabileet</h3>
             <ul>
@@ -80,25 +84,25 @@
               <li>Juhlatila</li>
             </ul>
           </div>
-          <!-- lomakkeet eivät ole vielä käytössä, joten niihin ei ole linkkejä -->
-          <a class="btn-event">Ilmoittaudu</a>
+          <!-- lomakkeet eivät ole vielä käytössä -->
+          <button type="button" class="btn-event">Ilmoittaudu</button>
         </div>
 
         <div class="events-item">
-          <img src="kuvat/ura_AI.png" alt="AI:illa tuotettu kuva kahden ihmisen tapaamisesta">
+          <img src="kuvat/ura_AI.png" alt="Tekoälyllä luotu kuva kahden henkilön tapaamisesta">
           <div>
             <h3>Urapäivät</h3>
             <ul>
-              <li>Ti 13.10</li>
+              <li>Ti 13.10.</li>
               <li>Klo 10:00</li>
-              <li> Tapahtumatori</li>
+              <li>Tapahtumatori</li>
             </ul>
           </div>
-          <a class="btn-event">Ilmoittaudu</a>
+          <button type="button" class="btn-event">Ilmoittaudu</button>
         </div>
 
         <div class="events-item">
-          <img src="kuvat/jooga_AI.png" alt="AI:illa tuotettu kuva joogaavasta naisesta">
+          <img src="kuvat/jooga_AI.png" alt="Tekoälyllä luotu kuva joogaavasta henkilöstä">
           <div>
             <h3>Joogasessio</h3>
             <ul>
@@ -107,24 +111,23 @@
               <li>Liikuntasali</li>
             </ul>
           </div>
-          <a class="btn-event">Ilmoittaudu</a>
+          <button type="button" class="btn-event">Ilmoittaudu</button>
         </div>
 
       </div>
     </section>
 
   </main>
+
   <footer>
     <!-- linkit portaalin eri osiin -->
-
-    <a href="index.html"> <span class="material-symbols-outlined">home</span><br> Koti</a>
-    <a href=""><span class="material-symbols-outlined">calendar_month</span> <br>
+    <a href="index.html"><span class="material-symbols-outlined" aria-hidden="true">home</span><br> Koti</a>
+    <a href="#events"><span class="material-symbols-outlined" aria-hidden="true">calendar_month</span><br>
       Tapahtumat</a>
-    <a href="uutiset.html"> <span class="material-symbols-outlined">newspaper</span><br>
-      Uutiset</a>
-    <a href="palvelut.html"><span class="material-symbols-outlined">home_repair_service</span> <br> Palvelut</a>
-    <a href=""><span class="material-symbols-outlined">account_circle</span><br> Profiili</a>
-
+    <a href="uutiset.html"><span class="material-symbols-outlined" aria-hidden="true">newspaper</span><br> Uutiset</a>
+    <a href="palvelut.html"><span class="material-symbols-outlined" aria-hidden="true">home_repair_service</span><br>
+      Palvelut</a>
+    <a href="#top"><span class="material-symbols-outlined" aria-hidden="true">account_circle</span><br> Profiili</a>
   </footer>
 
 </body>
