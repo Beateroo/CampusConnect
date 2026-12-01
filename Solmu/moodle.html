@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Moodlen toiminnot: meneillään olevat kurssit, tehtävälistat, palautuslaatikot ja saadut palautteet.">
+    <title>Moodlen toiminnot – Solmu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand-meta">
+                <img class="brand-logo" src="kuvat/Solmu_logo.jpg" alt="Solmu-palvelun kuvake" width="36" height="36">
+                <div>
+                    <p class="brand-title">Solmu · Moodle</p>
+                    <p class="brand-subtitle">Heikki Iso-Sipilä</p>
+                </div>
+            </div>
+            <a class="chip-link" href="kalenteri.html">Aikataulu</a>
+        </header>
+
+        <main>
+            <div class="banner-success" role="status">
+                <span>✓ Tehtävä merkitty palautetuksi.</span>
+                <a href="kalenteri.html" class="section-link">Näytä aikataulussa</a>
+            </div>
+
+            <div class="page-header">
+                <h1>Moodlen toiminnot</h1>
+                <p class="page-lead">Meneillään olevat kurssit, palautuslaatikot ja palautteet</p>
+            </div>
+
+            <section class="section-block" aria-labelledby="tehtavalistat-otsikko">
+                <div class="section-header">
+                    <h2 id="tehtavalistat-otsikko">Tehtävälistat ja palautuslaatikot</h2>
+                    <a class="section-link" href="kalenteri.html">Kalenteriin</a>
+                </div>
+
+                <ul class="card-list">
+                    <li class="card">
+                        <div class="section-header">
+                            <div>
+                                <h3>Viikkoharjoitus 4: SQL-kyselyt</h3>
+                                <p class="meta-text">Tietokannat · DL 1.12. klo 23.59</p>
+                            </div>
+                            <span class="badge badge-warn">Deadline pian</span>
+                        </div>
+                        <p>Palauta tehtävät PDF- tai SQL-tiedostona kurssin palautuslaatikkoon.</p>
+                        <a class="btn btn-primary" href="kalenteri.html">Avaa palautuslaatikko</a>
+                    </li>
+
+                    <li class="card">
+                        <div class="section-header">
+                            <div>
+                                <h3>Prototyyppi ja käytettävyystesti</h3>
+                                <p class="meta-text">Käyttöliittymäsuunnittelu · 3.12.</p>
+                            </div>
+                            <span class="badge badge-ok">Palautettu</span>
+                        </div>
+                        <p class="meta-text">Tiedosto lähetetty 28.11. klo 18.12. Odottaa opettajan arviointia.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="section-block" aria-labelledby="palautteet-otsikko">
+                <div class="section-header">
+                    <h2 id="palautteet-otsikko">Saadut palautteet</h2>
+                </div>
+                <article class="card">
+                    <div class="section-header">
+                        <h3>Käyttöliittymäsuunnittelu – Osa 1</h3>
+                        <span class="badge badge-moodle">18 / 20 p</span>
+                    </div>
+                    <blockquote class="meta-text">
+                        „Selkeä käyttäjäpersoona ja johdonmukainen korttirakenne. Värikontrastit täyttävät
+                        saavutettavuusvaatimukset.“
+                    </blockquote>
+                    <p class="meta-text">Opettaja: Kaisa Virtanen · 26.11.2026</p>
+                </article>
+            </section>
+
+            <section class="section-block" aria-labelledby="materiaalit-otsikko">
+                <div class="section-header">
+                    <h2 id="materiaalit-otsikko">Kurssimateriaalit ja tiedotteet</h2>
+                </div>
+                <ul class="card-list">
+                    <li class="list-row">
+                        <a class="row-link" href="peppi.html">
+                            <div>
+                                <h3>Luentokalvot ja ohjeet</h3>
+                                <p class="meta-text">3 kurssikansiota ajan tasalla</p>
+                            </div>
+                            <span class="chevron" aria-hidden="true">›</span>
+                        </a>
+                    </li>
+                    <li class="list-row">
+                        <a class="row-link" href="kalenteri.html">
+                            <div>
+                                <h3>Tiistain harjoitusryhmän sali vaihtuu</h3>
+                                <p class="meta-text">Tietokannat · Uusi sali B108 (näytä kalenterissa)</p>
+                            </div>
+                            <span class="chevron" aria-hidden="true">›</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Solmu · Moodlen toiminnot – Tehtävät, palautukset ja palautteet yhdessä paikassa.</p>
+        </footer>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Päävalikko">
+        <a href="index.html"><span class="nav-icon" aria-hidden="true">⊞</span><span>Kojelauta</span></a>
+        <a href="peppi.html"><span class="nav-icon" aria-hidden="true">🎓</span><span>Peppi</span></a>
+        <a href="moodle.html" aria-current="page"><span class="nav-icon"
+                aria-hidden="true">📘</span><span>Moodle</span></a>
+        <a href="kalenteri.html"><span class="nav-icon" aria-hidden="true">🗓</span><span>Kalenteri</span></a>
+    </nav>
+</body>
+
+</html>
