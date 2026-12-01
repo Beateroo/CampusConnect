@@ -12,18 +12,23 @@
   <meta name="theme-color" content="#0079C2">
 
   <link rel="manifest" href="manifest.json">
+  <link rel="preload" as="image" href="kuvat/koulu.jpg" fetchpriority="high">
   <link href="style.css" rel="stylesheet" type="text/css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=school,home,calendar_month,newspaper,home_repair_service,account_circle&display=swap">
 </head>
 
 <body>
 
-  <header>
+  <header id="top">
     <h1><span class="material-symbols-outlined" aria-hidden="true">school</span> CampusConnect</h1>
     <!-- ylätunnisteessa taustakuva ja tervetuloteksti -->
     <div class="welcome">
-      <p class="hello">Hei, Heikki Iso-Sipilä!</p>
-      <p>Tervetuloa kampukselle!</p>
+      <img class="welcome-bg" src="kuvat/koulu.jpg" alt="" aria-hidden="true" fetchpriority="high">
+      <div class="welcome-content">
+        <p class="hello">Hei, Heikki Iso-Sipilä!</p>
+        <p>Tervetuloa kampukselle!</p>
+      </div>
     </div>
   </header>
 
