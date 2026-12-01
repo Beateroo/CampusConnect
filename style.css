@@ -1,359 +1,191 @@
-/* -------------------
-   CSS-muuttujat
-------------------- */
+
+ /* -------------------
+     CSS-muuttujat
+  ------------------- */
+  
 :root {
-  color-scheme: light;
 
-  --color-primary: rgb(0, 121, 194);
-  /* HH Blue */
-  --color-secondary: rgb(202, 213, 16);
-  /* HH Apple Green */
-  --color-accent: rgb(223, 0, 110);
-  /* HH Pink */
-  --color-background: rgb(248, 250, 252);
-  /* Vaalea päätausta */
-  --color-surface: rgb(255, 255, 255);
-  /* Kortti- ja pintaväri */
-  --color-subtle: rgb(238, 242, 246);
-  /* Toissijainen pinta */
-  --color-text: rgb(15, 23, 42);
-  /* Tumma teksti */
-  --color-text-secondary: rgb(255, 255, 255);
-  /* Valkoinen teksti tummalla/sinisellä pohjalla */
+color-scheme: light; 
 
-  --color-background-secondary: var(--color-primary);
-  --color-accent-secondary: var(--color-accent);
-  --color-border: rgb(203, 213, 225);
+--color-primary:rgb(0,121,194);   /*HH Blue */
+--color-secondary:rgb(202,213,16);  /* HH APPLE GREEN */
+--color-accent:rgb(223,0,110);      /* HH PINK */
+--color-background:rgb(255,255,255);/* valkoinen */
+--color-surface:rgb(230,230,230);   /* harmaa*/
+--color-text:rgb(0,0,0); /* musta */
+--color-text-secondary:rgb(255,255,255); /*valkoinen*/
 
-  --font-body: "Roboto", system-ui, -apple-system, sans-serif;
-  --font-heading: "Roboto", system-ui, -apple-system, sans-serif;
-  --border-radius: 8px;
+--color-background-secondary:var(--color-primary);
+--color-accent-secondary:var(--color-accent);
+--color-border	: var(--color-primary);
+
+ --font-body: "Roboto", sans-serif;   
+ --font-heading : "Roboto", sans-serif; 
+ --border-radius: 8px;
 }
 
-/* -------------------
-   Yleiset tyylit
-------------------- */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
 
-body {
-  margin: 0;
-  font-family: var(--font-body);
-  background-color: var(--color-background);
-  color: var(--color-text);
-}
+  /* -------------------
+     Yleiset tyylit
+  ------------------- */
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    
+  }
+ 
+  header {
+    background-color: var(--color-background-secondary);
+    color: var(--color-text-secondary);
+    padding:1px;
+    text-align: center;
+    font-family: var(--font-heading);
+     }
 
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-  border: 0;
-}
 
-header {
-  background-color: var(--color-background-secondary);
-  color: var(--color-text-secondary);
-  padding: 8px 12px 12px;
-  text-align: center;
-  font-family: var(--font-heading);
-}
+header  a {font-size: 3em;
+           color:var(--color-primary);
+          text-decoration: none;
+          margin-left:10px}
 
-header a {
-  font-size: 3em;
-  color: var(--color-text-secondary);
-  text-decoration: none;
-  margin-left: 10px;
-}
+.hello {font-size: 1.2em;}
+.welcome {background-image: url(kuvat/koulu.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+padding: 10px;
+font-weight: bold;}
 
-.hello {
-  font-size: 1.2em;
-}
+h1 {margin:1px 0px; font-size: 1.6rem;}
 
-.welcome {
-  position: relative;
-  overflow: hidden;
-  padding: 12px;
-  border-radius: var(--border-radius);
-  font-weight: bold;
-  text-align: left;
-  background-color: var(--color-background-secondary);
-}
+h3 {margin-bottom:0px}
 
-.welcome-bg {
-  position: absolute;
-  inset: 0;
+h2 {font-size: 1.2rem;}
+
+main {padding: 1em 10px 40px 10px}
+
+
+
+footer {background-color: var(--color-background-secondary);
+  height: 50px;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: 0;
+position:fixed;
+bottom:0px;
+text-align: center;
+display: flex;
+  padding:5px 0px 0px  0px; 
+  color:var(--color-text-secondary);
+& a {flex:1; text-decoration: none; color:var(--color-text-secondary)}
 }
 
-.welcome-content {
-  position: relative;
-  z-index: 1;
-  color: var(--color-text-secondary);
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
-}
+  /* -------------------
+     Pikapalvelut
+  ------------------- */
+  #quick-services {
+    display: flex;
+    justify-content:center;
+   gap: 10px;
+    margin-bottom: 1rem;
+  }
 
-.welcome-content p {
-  margin: 0;
-}
+  .service-btn img {width: 100%;
+    max-width: 200px;
+    border-radius: 10px;
+   
+  }
 
-.welcome-content .hello {
-  margin-bottom: 4px;
-}
-
-h1 {
-  margin: 1px 0 8px;
-  font-size: 1.6rem;
-}
-
-h2 {
-  font-size: 1.2rem;
-}
-
-h3 {
-  margin-bottom: 0;
-}
-
-main {
-  padding: 1em 10px 64px 10px;
-}
-
-footer {
-  background-color: var(--color-surface);
-  border-top: 1px solid var(--color-border);
-  min-height: 50px;
-  width: 100%;
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  text-align: center;
-  display: flex;
-  align-items: center;
-  padding: 5px 0;
-  color: var(--color-text);
-  z-index: 100;
-}
-
-footer a {
-  flex: 1;
-  font-size: 0.875rem;
-  font-weight: 600;
-  text-decoration: none;
-  color: var(--color-primary);
-}
-
-/* -------------------
-   Pikapalvelut
-------------------- */
-#quick-services {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-  margin-bottom: 1rem;
-}
-
-.service-btn img {
-  display: block;
-  width: 100%;
-  max-width: 200px;
-  height: auto;
-  border-radius: 10px;
-}
-
-/* -------------------
-   Kampusuutiset ja tapahtumat
-------------------- */
-#dashboard,
-.dashboard {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
-#news,
-.news {
-  background-color: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--border-radius);
-  padding: 10px;
-}
-
-#news h2,
-.news h2 {
-  font-size: 1em;
-  background-color: var(--color-subtle);
-  padding: 10px;
-  border-radius: 6px;
-}
-
-#news a,
-.news a {
-  color: var(--color-text);
-  text-decoration: none;
-}
-
-#news ul,
-.news ul {
-  background-color: var(--color-surface);
-  padding: 0 0 5px;
-  margin-bottom: 5px;
-  margin-left: 2px;
-}
-
-#news li,
-.news li {
-  font-size: 0.9em;
-  display: none;
-  list-style-position: inside;
-  padding-left: 5px;
-}
-
-#news .start,
-.news .start {
-  display: list-item;
-}
-
-#news li::marker,
-.news li::marker {
-  color: var(--color-primary);
-  font-size: 1.5em;
-}
-
-#news li span,
-.news li span {
-  font-weight: 700;
-}
-
-#events,
-.events {
-  background-color: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--border-radius);
-  padding: 10px;
-}
-
-#events h2,
-.events h2 {
-  font-size: 1em;
-}
-
-#events h3,
-.events h3 {
-  font-size: 0.9em;
-}
-
-#events li,
-.events li {
-  font-size: 0.8em;
-}
-
-.events-item {
-  margin-bottom: 0.5rem;
-  padding: 0.5rem;
-  background-color: var(--color-background);
-  border: 1px solid var(--color-border);
-  border-radius: var(--border-radius);
-  display: flex;
-  gap: 10px;
-  align-items: center;
-}
-
-.events-item img {
-  width: 80px;
-  height: 80px;
-  object-fit: cover;
-  border-radius: 5px;
-  flex-shrink: 0;
-}
-
-.events-item h3 {
-  margin: 0 auto;
-}
-
-.events-item ul {
-  margin: 0;
-  list-style-type: none;
-  padding-left: 5px;
-}
-
-.events-item button {
-  min-height: 2em;
-}
-
-.events-item div {
-  flex: 1;
-}
-
-#events:last-child,
-.events:last-child {
-  padding-bottom: 50px;
-}
-
-.btn-event {
-  background-color: var(--color-background-secondary);
-  color: var(--color-text-secondary);
-  border: none;
-  padding: 0.3rem 0.6rem;
-  border-radius: var(--border-radius);
-  cursor: pointer;
-  font-size: 0.8rem;
-  font-weight: 600;
-}
-
-/* -------------------
-   Alisivujen headerit
-------------------- */
-.sub_header {
-  background-color: var(--color-background);
-  text-align: left;
-}
-
-.sub_header h1 {
-  color: var(--color-primary);
-  text-align: center;
-}
-
-.sub_header a {
-  font-size: 3em;
-  color: var(--color-primary);
-  text-decoration: none;
-  margin-left: 10px;
-}
-
-/* -------------------
-   Responsiivisuus
-------------------- */
-@media (min-width: 600px) {
-
-  #dashboard,
-  .dashboard {
-    flex-direction: row;
+  /* -------------------
+     Kampusuutiset ja tapahtumat
+  ------------------- */
+ 
+  #dashboard {
+    display: flex;
+    flex-direction: column;
     gap: 1rem;
   }
+ 
+  #news {
+      & h2 {font-size:1em;background-color: var(--color-surface);
+      padding:10px }         
+      & a {color:var(--color-text);
+           text-decoration: none;}
+       & ul { background-color: var(--color-background);       
+        padding:0px 0px 5px; margin-bottom: 5px; margin-left:2px;}
+       & li::marker {color:var(--color-primary); font-size:1.5em}
+           & .start {display:list-item} 
+      & li {font-size: 0.9em;
+            display: none;
+            list-style-position: inside;
+            padding-left: 5px;}
+      & li span {font-weight: 700;}
+        & a {color:var(--color-text);
+           text-decoration: none;}
+        }
+        
+#events {background-color: var(--color-surface);    
+    padding-left: 10px;
+    padding-right: 10px;
+   & h2 {font-size:1em;}
+   & h3 {font-size: 0.9em;}
+   & li {font-size: 0.8em;}}
 
-  #news,
-  .news {
-    flex: 1;
+  .events-item {
+    margin-bottom: 0.5rem;
+    padding: 0.5rem;
+    background-color: var(--color-background);
+    display: flex;
+    gap:10px;
+    align-items: center;
+
+    & img {width: 80px; height: 80px; border-radius:5px}
+    & h3 {margin: 0 auto}
+    & ul {margin: 0; list-style-type: none;
+       padding-left:5px}
+    & button {height: 2em;}
+    & div {flex:1}}  
+
+.events:last-child {  
+  padding-bottom:50px    
   }
 
-  #news li,
-  .news li {
-    display: list-item;
+  .btn-event {
+    background-color: var(--color-background-secondary);
+    color:var(--color-text-secondary);
+    border: none;
+    padding: 0.3rem 0.6rem;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    font-size: 0.8rem;
   }
 
-  #events,
-  .events {
-    flex: 1;
+/* -------------------
+alisivujen headerit 
+-----------------------*/
+.sub_header { background-color: var(--color-background);
+       text-align: left;
+   & h1 {color:var(--color-primary); text-align: center;}
+    & a {font-size: 3em;
+           color:var(--color-primary);
+          text-decoration: none;
+          margin-left:10px}
+    }
+
+ 
+  /* -------------------
+     Responsiivisuus 
+  ------------------- */
+  @media (min-width: 600px) {
+    .dashboard {
+      flex-direction: row;
+      gap: 1rem;
+    }
+    .news {
+      flex: 1;
+    }
+
+  #news li {display: list-item;}
+    .events {
+      flex: 1;
+    }
   }
-}
